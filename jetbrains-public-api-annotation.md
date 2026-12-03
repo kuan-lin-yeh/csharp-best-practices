@@ -117,7 +117,6 @@ The comment has no runtime effect; it is metadata for human readers and shows up
 **Covered by the parent annotation (no extra attribute needed):**
 
 ```csharp
-// Real example: src/CoreSDK.Redux.Toolkit/StateReferenceComparer.cs
 [PublicAPI]
 public static class StateReferenceComparer
 {
@@ -150,7 +149,7 @@ public abstract class AsyncThunk<TSelf, TArg, TReturned, TState>
 
 The inspection family covers both access and assignment uses (`NotAccessedField.Global`, `UnusedMember.Global`, `UnassignedField.Global`), but neither variant transits into nested types. Adding `[PublicAPI]` directly on each nested type clears the flags.
 
-**Rule of thumb:** apply the AGENTS.md "All public types: `[PublicAPI]`" requirement **recursively** — every public type in `src/CoreSDK.Redux.*/`, including nested types, needs its own `[PublicAPI]`.
+**Rule of thumb:** apply `[PublicAPI]` **recursively** — every public type in the API surface, including nested types, needs its own `[PublicAPI]`.
 
 ### 3.6 `partial class` — place the attribute on exactly one fragment
 
