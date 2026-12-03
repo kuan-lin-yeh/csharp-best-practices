@@ -1,12 +1,13 @@
 # C# Best Practices
 
-Cross-project objective best practices for C# access modifiers, Nullable Reference Types (including Unity-specific NRT caveats), and JetBrains `[PublicAPI]` annotations.
+Cross-project objective best practices for C# access modifiers, namespace design, Nullable Reference Types (including Unity-specific NRT caveats), and JetBrains `[PublicAPI]` annotations.
 
 ## Contents
 
 - [`csharp-accessibility-best-practices.md`](csharp-accessibility-best-practices.md) — Microsoft .NET Framework Design Guidelines for visibility and member design.
-- [`csharp-nullable-reference-types.md`](csharp-nullable-reference-types.md) — NRT contexts, attributes, generics, pitfalls, and Unity-specific considerations.
-- [`jetbrains-public-api-annotation.md`](jetbrains-public-api-annotation.md) — JetBrains `[PublicAPI]` annotation semantics and usage checklist.
+- [`csharp-namespace-design-best-practices.md`](csharp-namespace-design-best-practices.md) — Microsoft Framework Design Guidelines for namespace naming and collision avoidance.
+- [`csharp-nullable-reference-types-best-practices.md`](csharp-nullable-reference-types-best-practices.md) — Official Microsoft and Unity guidance on Nullable Reference Types.
+- [`jetbrains-public-api-best-practices.md`](jetbrains-public-api-best-practices.md) — JetBrains `[PublicAPI]` annotation semantics and caveats.
 
 ## Usage via `git subtree`
 

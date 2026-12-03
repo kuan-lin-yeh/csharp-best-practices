@@ -1,6 +1,6 @@
 # C# Accessibility Best Practices
 
-Accessibility guidance distilled from Microsoft's official .NET Framework Design Guidelines and C# language reference. Per [doc-accuracy.md §8](https://github.com/kuan-lin-yeh/ai-docs-best-practices/blob/main/doc-accuracy.md), this doc keeps only externally-sourced guidance; project-specific accessibility conventions belong in the adopting repository's own docs.
+Accessibility guidance distilled from Microsoft's official .NET Framework Design Guidelines and C# language reference. Per [doc-accuracy.md §8](https://github.com/kuan-lin-yeh/ai-docs-best-practices/blob/main/doc-accuracy.md), this doc keeps only the externally-sourced guidance; project-specific accessibility conventions belong in the adopting repository's own docs.
 
 **Primary sources:**
 - [Access Modifiers — C# Programming Guide](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers)
@@ -78,8 +78,8 @@ Only override these defaults when a larger visibility is explicitly required.
 
 ```csharp
 // ✅ correct
-public void Execute() => _Execute();          // public, non-virtual wrapper
-protected virtual void _Execute() { ... }     // extension point, visible only to subclasses
+public void Execute() => ExecuteCore();          // public, non-virtual wrapper
+protected virtual void ExecuteCore() { ... }     // extension point, visible only to subclasses
 
 // ❌ avoid — exposes the extension point as part of the public contract
 public virtual void Execute() { ... }
